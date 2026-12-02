@@ -513,3 +513,5 @@ date,city,total_bikes,active_stations,total_capacity
 2026-11-30,Bradford,132,35,298
 2026-12-01,Leeds,554,90,928
 2026-12-01,Bradford,128,35,298
+2026-12-02,Leeds,539,90,928
+2026-12-02,Bradford,111,35,298
